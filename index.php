@@ -131,7 +131,7 @@ include "koneksi.php";
             <h1 class="fw-bold display-4 pb-3">gallery</h1>
             <div id="carouselExample" class="carousel slide">
               
-              <div class="carousel-inner rounded-4">
+              <div class="carousel-inner">
                   <div class="carousel-item active">
                     <img src="img/Peace.gif" class="d-block w-100" alt="...">
                   </div>
@@ -168,8 +168,8 @@ include "koneksi.php";
             <div class="row row-cols-1 row-cols-md-4 g-4 justify-content-center">
             
               <div class="col"><!--itu mx-auto biar center pas mobile-->
-                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
-                  <div class="card-body" style="background-color: #a6bbc9 !important">
+                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
+                  <div class="card-body" style="background-color: #a6bbc9 !important;">
                     <img src="img/Blue Dusk.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Senin</h4>
                     <br>
@@ -189,7 +189,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #d7c9f1 !important;">
                     <img src="img/Dusty Lilac.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Selasa</h4>
@@ -210,7 +210,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #a4bead !important;">
                     <img src="img/Botanist's Window.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Rabu</h4>
@@ -237,7 +237,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #f5d1b2 !important;">
                     <img src="img/Summer Haze.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Jumat</h4>
@@ -262,61 +262,48 @@ include "koneksi.php";
         </section>
         <!-- Schedule end -->
         <!-- Profile begin -->
-        <section id="profile" class="text-center p-5 bg-primary-subtle text-sm-start">
+        <section id="profile" class="text-center p-5 bg-primary-subtle">
           <div class="container">
-            <h1 class="fw-bold display-4 pb-4">Profil Mahasiswa</h1>
-            <!-- flex-column untuk mobile, flex-md-row untuk desktop -->
-            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-5 mx-auto">  
-
-              <img src="img/DSC08453.jpg.jpeg" alt="Foto Profil" style="width: 250px; height: 250px; border-radius: 50%; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">              
-
-              <table class="text-start fs-5">
-                <tr>              
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">Nama</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">isi nama</td>
-                </tr>
-                <tr>
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">NIM</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">ini nim</td>
-                </tr>
-                <tr>
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">Program Studi</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">isi program studi</td>
-                </tr>
-                <tr>
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">Email</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">isi akun</td>
-                </tr>
-                <tr>
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">Telepon</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">ini no telphone</td>
-                </tr>
-                <tr>
-                  <td class="pb-2" style="font-weight: bold; width: 220px;">Alamat</td>
-                  <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">Isi alamat</td>
-                </tr>
-              </table>
-            </div>
-                                
+            <h1 class="fw-bold display-4 pb-4">Profil Kelompok</h1>
+            <ul class="list-unstyled d-inline-block text-start fs-5 mb-0">
+              <li class="d-flex align-items-center gap-3 mb-3">
+                <a href="https://github.com/JayWillSurvive" target="_blank" rel="noopener" aria-label="GitHub Muhammad Jaffar Assegaf" class="text-body fs-3 text-center flex-shrink-0" style="width: 36px;"><img src="https://github.com/JayWillSurvive.png" alt="" width="34" height="34" class="rounded d-block mx-auto"></a>
+                <div>
+                  <div class="fw-bold">Muhammad Jaffar Assegaf</div>
+                  <div>A11.2025.16279</div>
+                </div>
+              </li>
+              <li class="d-flex align-items-center gap-3 mb-3">
+                <a href="https://github.com/Sri-Yudhikamulya" target="_blank" rel="noopener" aria-label="GitHub Sri Yudhikamulya" class="text-body fs-3 text-center flex-shrink-0" style="width: 36px;"><img src="https://github.com/Sri-Yudhikamulya.png" alt="" width="34" height="34" class="rounded d-block mx-auto"></a>
+                <div>
+                  <div class="fw-bold">Sri Yudhikamulya</div>
+                  <div>A11.2025.16368</div>
+                </div>
+              </li>
+              <li class="d-flex align-items-center gap-3 mb-3">
+                <a href="https://github.com/Syraaa315" target="_blank" rel="noopener" aria-label="GitHub Chintari Sayra Ardhana" class="text-body fs-3 text-center flex-shrink-0" style="width: 36px;"><img src="https://github.com/Syraaa315.png" alt="" width="34" height="34" class="rounded d-block mx-auto"></a>
+                <div>
+                  <div class="fw-bold">Chintari Sayra Ardhana</div>
+                  <div>A11.2025.16278</div>
+                </div>
+              </li>
+              <li class="d-flex align-items-center gap-3 mb-3">
+                <a href="https://github.com/muffaariell20" target="_blank" rel="noopener" aria-label="GitHub Aril Muffatikhatus Sakdiyah" class="text-body fs-3 text-center flex-shrink-0" style="width: 36px;"><img src="https://github.com/muffaariell20.png" alt="" width="34" height="34" class="rounded d-block mx-auto"></a>
+                <div>
+                  <div class="fw-bold">Aril Muffatikhatus Sakdiyah</div>
+                  <div>A11.2025.16277</div>
+                </div>
+              </li>
+            </ul>
           </div>
         </section>
         <!-- Profile end -->
         <!-- footer begin -->
         <footer class="text-center p-5 bg-primary-subtle">
         <div>
-          <a href="https://www.instagram.com/sriyudhikamulya"><i class="bi bi-instagram h2 p-2 text-dark"></i></a>
-          <a href="https://wa.me/+89613766568"><i class="bi bi-whatsapp h2 p-2 text-dark"></i></a>
+          <a href="https://github.com/Sri-Yudhikamulya/AI_DailyJournal" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github h2 p-2 text-dark"></i></a>
         </div> 
 
-          <div>
-            Sri Yudhikamulya &copy; 2026
-          </div>        
         </footer>
     <!-- footer end -->
     <!-- Tombol Back to Top -->
