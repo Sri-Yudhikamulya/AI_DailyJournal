@@ -131,7 +131,7 @@ include "koneksi.php";
             <h1 class="fw-bold display-4 pb-3">gallery</h1>
             <div id="carouselExample" class="carousel slide">
               
-              <div class="carousel-inner">
+              <div class="carousel-inner rounded-4">
                   <div class="carousel-item active">
                     <img src="img/Peace.gif" class="d-block w-100" alt="...">
                   </div>
