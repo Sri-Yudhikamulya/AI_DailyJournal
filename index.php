@@ -274,32 +274,32 @@ include "koneksi.php";
                 <tr>              
                   <td class="pb-2" style="font-weight: bold; width: 220px;">Nama</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">Sri Yudhikamulya</td>
+                  <td class="pb-2">isi nama</td>
                 </tr>
                 <tr>
                   <td class="pb-2" style="font-weight: bold; width: 220px;">NIM</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">A11.2025.16368</td>
+                  <td class="pb-2">ini nim</td>
                 </tr>
                 <tr>
                   <td class="pb-2" style="font-weight: bold; width: 220px;">Program Studi</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">Teknik Informatika</td>
+                  <td class="pb-2">isi program studi</td>
                 </tr>
                 <tr>
                   <td class="pb-2" style="font-weight: bold; width: 220px;">Email</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">111202516368@mhs.dinus.ac.id</td>
+                  <td class="pb-2">isi akun</td>
                 </tr>
                 <tr>
                   <td class="pb-2" style="font-weight: bold; width: 220px;">Telepon</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">+62 896 1376 6568</td>
+                  <td class="pb-2">ini no telphone</td>
                 </tr>
                 <tr>
                   <td class="pb-2" style="font-weight: bold; width: 220px;">Alamat</td>
                   <td class="pb-2" style="width: 20px;">:</td>
-                  <td class="pb-2">Perumahan Kalisalah, Jl. Pines, No. 7, RT 2 RW 1, Batang</td>
+                  <td class="pb-2">Isi alamat</td>
                 </tr>
               </table>
             </div>
