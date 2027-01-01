@@ -168,8 +168,8 @@ include "koneksi.php";
             <div class="row row-cols-1 row-cols-md-4 g-4 justify-content-center">
             
               <div class="col"><!--itu mx-auto biar center pas mobile-->
-                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
-                  <div class="card-body" style="background-color: #a6bbc9 !important;">
+                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
+                  <div class="card-body" style="background-color: #a6bbc9 !important">
                     <img src="img/Blue Dusk.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Senin</h4>
                     <br>
@@ -189,7 +189,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #d7c9f1 !important;">
                     <img src="img/Dusty Lilac.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Selasa</h4>
@@ -210,7 +210,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #a4bead !important;">
                     <img src="img/Botanist's Window.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Rabu</h4>
@@ -237,7 +237,7 @@ include "koneksi.php";
               </div>
 
               <div class="col">
-                <div class="card mx-auto" style="width: 16rem; height: 34rem;">
+                <div class="card mx-auto rounded-3 overflow-hidden" style="width: 16rem; height: 34rem;">
                   <div class="card-body" style="background-color: #f5d1b2 !important;">
                     <img src="img/Summer Haze.gif" class="card-img" alt="...">
                     <h4 class="mt-2 mb-0">Jumat</h4>
