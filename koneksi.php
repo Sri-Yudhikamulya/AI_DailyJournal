@@ -4,7 +4,7 @@ date_default_timezone_set('Asia/Jakarta');
 $servername = "localhost";
 $username = "root";
 $password = "";
-$db = "webdailyjournal";
+$db = "ai_journal";
 
 $conn = new mysqli ($servername, $username, $password, $db);
 
